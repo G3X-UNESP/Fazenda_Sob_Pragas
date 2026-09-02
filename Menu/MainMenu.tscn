@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://cv8iig1621axs"]
+
+[ext_resource type="Script" uid="uid://c22julv7yteis" path="res://Menu/main_menu.gd" id="1_e1xpn"]
+[ext_resource type="Texture2D" uid="uid://c7ljc12xbm6ha" path="res://Menu/menu.jpeg" id="2_swd6r"]
+[ext_resource type="AudioStream" uid="uid://cv5lfdqse1f5h" path="res://sounds/main_music.mp3" id="3_tma8a"]
+
+[node name="MainMenu" type="Control" unique_id=2053526734]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e1xpn")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1956327239]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -160.0
+offset_top = -89.00001
+offset_right = 1216.0
+offset_bottom = 679.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.233, 0.233)
+texture = ExtResource("2_swd6r")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1241590028]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = -50.5
+offset_right = 74.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="iniciar" type="Button" parent="VBoxContainer" unique_id=1305255930]
+layout_mode = 2
+theme_override_constants/outline_size = 5
+text = "Jogar"
+
+[node name="tutorial" type="Button" parent="VBoxContainer" unique_id=173942771]
+layout_mode = 2
+theme_override_constants/outline_size = 5
+text = "Tutorial"
+
+[node name="sair" type="Button" parent="VBoxContainer" unique_id=950229400]
+layout_mode = 2
+theme_override_constants/outline_size = 5
+text = "Sair"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1846285460]
+stream = ExtResource("3_tma8a")
+autoplay = true
+parameters/looping = true
+
+[connection signal="pressed" from="VBoxContainer/iniciar" to="." method="_on_iniciar_pressed"]
+[connection signal="pressed" from="VBoxContainer/tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="VBoxContainer/sair" to="." method="_on_sair_pressed"]

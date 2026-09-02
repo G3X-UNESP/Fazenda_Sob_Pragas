@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dr84xnace5nup"]
+
+[ext_resource type="Texture2D" uid="uid://c2u3x5vft83e4" path="res://terrain/assets/objects.png" id="1_q0grn"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q4qal"]
+resource_name = "objects"
+texture = ExtResource("1_q0grn")
+0:5/size_in_atlas = Vector2i(3, 4)
+0:5/0 = 0
+0:5/0/texture_origin = Vector2i(0, 18)
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-11.960607, -4.856185, 11.960606, -5.2159023, 11.960606, 8.093643, -11.960607, 8.093643)
+10:7/size_in_atlas = Vector2i(2, 2)
+10:7/0 = 0
+10:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-11.960606, -8.45336, 11.600889, -7.733925, 11.960604, 10.251947, -13.399475, 9.3526535, -11.960606, -8.45336)
+9:4/0 = 0
+8:3/0 = 0
+7:2/0 = 0
+7:1/0 = 0
+6:0/0 = 0
+5:0/0 = 0
+6:1/0 = 0
+6:2/0 = 0
+7:3/0 = 0
+10:4/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_6qh8b"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_q4qal")
+
+[node name="Objects_terrain" type="TileMap" unique_id=742942173]
+y_sort_enabled = true
+tile_set = SubResource("TileSet_6qh8b")
+format = 2
+layer_0/y_sort_enabled = true

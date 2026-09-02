@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://qe34criwynm"]
+
+[ext_resource type="Script" uid="uid://xkuy78owxjj6" path="res://Menu/tutorial.gd" id="1_2q0q3"]
+[ext_resource type="Texture2D" uid="uid://c1fnqjkxlxsld" path="res://Menu/tutorial.jpeg" id="2_rvccs"]
+
+[node name="Tutorial" type="Control" unique_id=1301561177]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("1_2q0q3")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=95263331]
+layout_mode = 1
+offset_left = -160.00002
+offset_top = -179.0
+offset_right = 1216.0
+offset_bottom = 589.0
+scale = Vector2(0.233, 0.233)
+texture = ExtResource("2_rvccs")
+
+[node name="Voltar" type="Button" parent="." unique_id=1793954133]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 89.0
+offset_top = -178.0
+offset_right = 158.0
+offset_bottom = -147.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 5
+text = "Voltar"
+
+[connection signal="pressed" from="Voltar" to="." method="_on_voltar_pressed"]

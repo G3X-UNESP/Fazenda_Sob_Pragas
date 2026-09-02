@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dhf1wq5f4m2n1"]
+
+[ext_resource type="Script" uid="uid://bu5nng6kikttv" path="res://components/scripts/mob_spawner.gd" id="1_47gfn"]
+
+[node name="MobSpawner" type="Node2D" unique_id=1435190704]
+script = ExtResource("1_47gfn")
+
+[node name="Timer" type="Timer" parent="." unique_id=2140979422]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

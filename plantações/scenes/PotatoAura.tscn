@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cdtqcbh7qr6cw"]
+
+[ext_resource type="Script" uid="uid://b1vnlauvdfiqy" path="res://plantações/scripts/potato_aura.gd" id="1_8f41a"]
+[ext_resource type="Texture2D" uid="uid://eqjy45xtgqrs" path="res://plantações/Batata/batata.png" id="2_4736j"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4736j"]
+radius = 92.39589
+
+[node name="PotatoAura" type="Area2D" unique_id=1695857711]
+script = ExtResource("1_8f41a")
+
+[node name="Collission" type="CollisionShape2D" parent="." unique_id=1609805350]
+show_behind_parent = true
+z_index = 2
+shape = SubResource("CircleShape2D_4736j")
+debug_color = Color(0.71024835, 0.45208305, 0.48991263, 0.41960785)
+
+[node name="Timer" type="Timer" parent="." unique_id=311995155]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=573315800]
+position = Vector2(1.2500014, -2.999999)
+scale = Vector2(1.591346, 1.65)
+texture = ExtResource("2_4736j")

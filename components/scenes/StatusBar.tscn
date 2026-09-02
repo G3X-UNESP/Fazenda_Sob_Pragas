@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://cficwsgvky3ls"]
+
+[ext_resource type="Script" uid="uid://cqo7w524gd0f7" path="res://components/scripts/status_bar.gd" id="1_cfwni"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3e5do"]
+bg_color = Color(0, 0.737976, 0.14761332, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3qsfp"]
+bg_color = Color(0, 0, 0, 0.7529412)
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+shadow_offset = Vector2(0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i1s1g"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="StatusBar" type="ProgressBar" unique_id=1828535813]
+z_index = 1
+offset_right = 240.0
+offset_bottom = 27.0
+theme_override_styles/fill = SubResource("StyleBoxFlat_3e5do")
+value = 60.0
+show_percentage = false
+script = ExtResource("1_cfwni")
+
+[node name="DamageBar" type="ProgressBar" parent="." unique_id=1651301695]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_3qsfp")
+theme_override_styles/fill = SubResource("StyleBoxFlat_i1s1g")
+show_percentage = false
+
+[node name="Timer" type="Timer" parent="." unique_id=241828832]
+wait_time = 0.4
+one_shot = true
+
+[node name="Label" type="Label" parent="." unique_id=1902395504]
+z_index = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 8
+text = "100/100"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true

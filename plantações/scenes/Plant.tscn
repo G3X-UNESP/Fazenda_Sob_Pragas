@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://btf0hqt5dk4po"]
+
+[ext_resource type="Script" uid="uid://thqvmcb484sp" path="res://plantações/scripts/plant.gd" id="1_ct4b7"]
+[ext_resource type="Texture2D" uid="uid://cqifgkb736113" path="res://plantações/Base_plantação_seca.png" id="2_35pgy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ct4b7"]
+size = Vector2(384, 384)
+
+[node name="Plant" type="Node2D" unique_id=1124322740]
+script = ExtResource("1_ct4b7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1274715080]
+texture = ExtResource("2_35pgy")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=981940304]
+position = Vector2(2, 2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1631318934]
+show_behind_parent = true
+shape = SubResource("RectangleShape2D_ct4b7")
+
+[node name="Timer" type="Timer" parent="." unique_id=599644331]
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
